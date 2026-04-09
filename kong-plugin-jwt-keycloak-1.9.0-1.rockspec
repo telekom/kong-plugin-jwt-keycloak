@@ -1,10 +1,10 @@
--- SPDX-FileCopyrightText: 2025 Deutsche Telekom AG
+-- SPDX-FileCopyrightText: 2025-2026 Deutsche Telekom AG
 --
 -- SPDX-License-Identifier: Apache-2.0
 
 local plugin_name = "jwt-keycloak"
 local package_name = "kong-plugin-" .. plugin_name
-local package_version = "1.8.1"
+local package_version = "1.9.0"
 local rockspec_revision = "1"
 
 local github_account_name = "telekom"
