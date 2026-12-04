@@ -18,7 +18,7 @@ local function get_request(request_url)
 
     local res, req_err = httpc:request_uri(request_url, {
         method = "GET",
-        ssl_verify = false,
+        ssl_verify = true,
     })
 
     if not res then
