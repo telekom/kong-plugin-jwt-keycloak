@@ -1,0 +1,29 @@
+Dockerfile
+  s_b3247d94dd15b6::t_9f2dbb7bc1c61a 47
+kong-plugin-jwt-keycloak-1.9.0-1.rockspec
+  s_b3247d94dd15b6::t_69bd485c5bcd1e 1,7
+spec/helpers.lua
+  s_b3247d94dd15b6::t_63e2a8e7c4241e 125-135,137-138,141-143,156,162
+README.md
+  s_b3247d94dd15b6::t_bc9c8f2267b63b 93,101
+src/keycloak_keys.lua
+  s_b3247d94dd15b6::t_63e2a8e7c4241e 5,9-14,17,19-22,25-33,36-37,45,50
+docker-compose.yml
+  s_b3247d94dd15b6::t_5357e55b84269d 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6d1f4477e807f6556dd575c6308495bf004bb4a2",
+  "prompts": {},
+  "sessions": {
+    "s_b3247d94dd15b6": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dbe64686bffeYKbCezT7jhF1tI",
+        "model": "gemini-4-neon"
+      },
+      "human_author": "Niklas Beilmann <niklas.beilmann@telekom.de>"
+    }
+  }
+}
